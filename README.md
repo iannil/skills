@@ -4,7 +4,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](package.json)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-41-blue.svg)](#available-skills)
 [![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](package.json)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-ready-8A2BE2.svg)](#install)
@@ -328,6 +328,13 @@ skills/
 └── writing-absurd-xianxia/SKILL.md
 ```
 
+## Community
+
+- [Report a bug or request a skill](https://github.com/iannil/skills/issues/new/choose).
+- [Contribute a change](CONTRIBUTING.md) and read the [Code of Conduct](CODE_OF_CONDUCT.md).
+- [Report a security vulnerability privately](SECURITY.md).
+- [Find accessibility options or report a barrier](ACCESSIBILITY.md).
+
 ## License
 
-MIT
+[MIT](LICENSE)
