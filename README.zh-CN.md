@@ -4,7 +4,7 @@
 
 [English](README.md) | **简体中文**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](package.json)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-41-blue.svg)](#可用技能)
 [![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg)](package.json)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-ready-8A2BE2.svg)](#安装)
@@ -328,6 +328,13 @@ skills/
 └── writing-absurd-xianxia/SKILL.md
 ```
 
+## 社区
+
+- [报告问题或建议新增技能](https://github.com/iannil/skills/issues/new/choose)。
+- 提交修改前，请阅读[贡献指南](CONTRIBUTING.md)和[行为准则](CODE_OF_CONDUCT.md)。
+- [私下报告安全漏洞](SECURITY.md)。
+- [查看无障碍使用说明或反馈使用障碍](ACCESSIBILITY.md)。
+
 ## 许可证
 
-MIT
+[MIT](LICENSE)
